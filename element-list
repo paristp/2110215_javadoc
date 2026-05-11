@@ -1,0 +1,15 @@
+application
+dummy
+gui
+logic
+logic.achievements
+logic.achievements.anomaly
+logic.achievements.common
+logic.achievements.epic
+logic.achievements.mythic
+logic.achievements.rare
+logic.achievements.uncommon
+logic.boosts
+logic.boosts.hacker
+logic.boosts.noob
+logic.boosts.pro
